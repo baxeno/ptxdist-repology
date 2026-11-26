@@ -42,12 +42,6 @@
     "license": "MIT AND BSD-3-Clause"
   },
   {
-    "name": "arm-memspeed",
-    "version": "1.0",
-    "upstream_urls": "http://www.kreuzholzen.de/src/arm-memspeed/arm-memspeed-1.0.tar.bz2",
-    "license": "GPL-2.0-only"
-  },
-  {
     "name": "armadillo",
     "version": "12.6.6",
     "upstream_urls": "https://sourceforge.net/projects/arma/files/armadillo-12.6.6.tar.xz",
@@ -94,6 +88,12 @@
     "version": "0.3.6",
     "upstream_urls": "https://audiofile.68k.org/audiofile-0.3.6.tar.gz",
     "license": "GPL-2.0-only AND LGPL-2.0-only"
+  },
+  {
+    "name": "audit",
+    "version": "4.2.1",
+    "upstream_urls": "https://github.com/linux-audit/audit-userspace/archive/refs/tags/v4.2.1.tar.gz",
+    "license": "GPL-2.0-or-later AND LGPL-2.1-or-later"
   },
   {
     "name": "autossh",
@@ -295,9 +295,15 @@
   },
   {
     "name": "cereal",
-    "version": "1.3.0",
-    "upstream_urls": "https://github.com/USCiLab/cereal/archive/refs/tags/v1.3.0.tar.gz",
+    "version": "1.3.2",
+    "upstream_urls": "https://github.com/USCiLab/cereal/archive/refs/tags/v1.3.2.tar.gz",
     "license": "BSD-3-Clause"
+  },
+  {
+    "name": "checkpolicy",
+    "version": "3.11",
+    "upstream_urls": "https://github.com/SELinuxProject/selinux/releases/download/3.11/checkpolicy-3.11.tar.gz",
+    "license": "GPL-2.0-only AND LGPL-2.1-or-later"
   },
   {
     "name": "chrony",
@@ -319,9 +325,9 @@
   },
   {
     "name": "cmatrix",
-    "version": "1.2a",
-    "upstream_urls": "https://downloads.sourceforge.net/sourceforge/cmatrix/cmatrix/1.2a/cmatrix-1.2a.tar.gz",
-    "license": "GPL-2.0-only"
+    "version": "2.0",
+    "upstream_urls": "https://github.com/abishekvashok/cmatrix/archive/refs/tags/v2.0.tar.gz",
+    "license": "GPL-3.0-or-later"
   },
   {
     "name": "cmocka",
@@ -385,9 +391,9 @@
   },
   {
     "name": "cppzmq",
-    "version": "ee47ae4cddc3",
-    "upstream_urls": "https://github.com/zeromq/cppzmq.git;tag=ee47ae4cddc3",
-    "license": "unknown"
+    "version": "4.11.0",
+    "upstream_urls": "https://github.com/zeromq/cppzmq/archive/v4.11.0.tar.gz",
+    "license": "MIT"
   },
   {
     "name": "cpuburn-arm",
@@ -445,8 +451,8 @@
   },
   {
     "name": "dash",
-    "version": "0.5.5.1",
-    "upstream_urls": "http://gondor.apana.org.au/~herbert/dash/files/dash-0.5.5.1.tar.gz",
+    "version": "0.5.13.6",
+    "upstream_urls": "http://gondor.apana.org.au/~herbert/dash/files/dash-0.5.13.6.tar.gz",
     "license": "BSD-3-Clause AND GPL-2.0-or-later"
   },
   {
@@ -463,14 +469,14 @@
   },
   {
     "name": "dbench",
-    "version": "3.04",
-    "upstream_urls": "https://www.samba.org/ftp/tridge/dbench/dbench-3.04.tar.gz",
-    "license": "GPL-2.0-or-later"
+    "version": "5.00",
+    "upstream_urls": "https://github.com/sahlberg/dbench/archive/refs/tags/dbench-5.00.tar.gz",
+    "license": "GPL-3.0-or-later"
   },
   {
     "name": "dbus",
-    "version": "1.16.2",
-    "upstream_urls": "https://dbus.freedesktop.org/releases/dbus/dbus-1.16.2.tar.xz",
+    "version": "1.16.4",
+    "upstream_urls": "https://dbus.freedesktop.org/releases/dbus/dbus-1.16.4.tar.xz",
     "license": "(AFL-2.1 OR GPL-2.0-or-later) AND MIT"
   },
   {
@@ -499,9 +505,9 @@
   },
   {
     "name": "dhcp-helper",
-    "version": "1.1",
-    "upstream_urls": "http://www.thekelleys.org.uk/dhcp-helper/dhcp-helper-1.1.tar.gz",
-    "license": "GPL-2.0-only"
+    "version": "1.2",
+    "upstream_urls": "https://thekelleys.org.uk/dhcp-helper/dhcp-helper-1.2.tar.gz",
+    "license": "GPL-2.0-only OR GPL-3.0-only"
   },
   {
     "name": "diffutils",
@@ -571,8 +577,8 @@
   },
   {
     "name": "easy-rsa",
-    "version": "2.2.2",
-    "upstream_urls": "https://github.com/OpenVPN/easy-rsa/archive/2.2.2.tar.gz",
+    "version": "3.2.7",
+    "upstream_urls": "https://github.com/OpenVPN/easy-rsa/releases/download/v3.2.7/EasyRSA-3.2.7.tgz",
     "license": "GPL-2.0-only"
   },
   {
@@ -582,16 +588,10 @@
     "license": "GPL-2.0-or-later AND GPL-2.0-only"
   },
   {
-    "name": "ed",
-    "version": "1.14.2",
-    "upstream_urls": "https://ftp.gnu.org/gnu/ed/ed-1.14.2.tar.lz https://ftpmirror.gnu.org/ed/ed-1.14.2.tar.lz",
-    "license": "GPL-3.0-only"
-  },
-  {
     "name": "efax",
-    "version": "0.9",
-    "upstream_urls": "https://www.ibiblio.org/pub/Linux/apps/serialcomm/fax/efax-0.9.tar.gz",
-    "license": "unknown"
+    "version": "0.9a-001114",
+    "upstream_urls": "https://www.cce.com/efax/download/efax-0.9a-001114.tar.gz",
+    "license": "GPL-2.0-or-later"
   },
   {
     "name": "efibootmgr",
@@ -628,12 +628,6 @@
     "version": "7.2",
     "upstream_urls": "https://mirrors.edge.kernel.org/pub/linux/../software/network/ethtool/ethtool-7.2.tar.xz https://www.kernel.org/pub/linux/../software/network/ethtool/ethtool-7.2.tar.xz",
     "license": "GPL-2.0-only"
-  },
-  {
-    "name": "eventlog",
-    "version": "0.2.12",
-    "upstream_urls": "https://my.balabit.com/downloads/syslog-ng/sources/3.2.2/source/eventlog_0.2.12.tar.gz",
-    "license": "BSD-3-Clause"
   },
   {
     "name": "evtest",
@@ -738,12 +732,6 @@
     "license": "BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.0-or-later"
   },
   {
-    "name": "flashbench",
-    "version": "20120222",
-    "upstream_urls": "http://bwalle.de/programme/flashbench-20120222.tar.gz",
-    "license": "GPL v2"
-  },
-  {
     "name": "flex",
     "version": "2.6.4",
     "upstream_urls": "https://github.com/westes/flex/releases/download/v2.6.4/flex-2.6.4.tar.gz",
@@ -823,8 +811,8 @@
   },
   {
     "name": "gflags",
-    "version": "2.0",
-    "upstream_urls": "https://github.com/gflags/gflags/archive/v2.0.tar.gz",
+    "version": "2.3.1",
+    "upstream_urls": "https://github.com/gflags/gflags/archive/v2.3.1.tar.gz",
     "license": "BSD-3-Clause"
   },
   {
@@ -835,8 +823,8 @@
   },
   {
     "name": "glew",
-    "version": "1.10.0",
-    "upstream_urls": "https://downloads.sourceforge.net/sourceforge/glew/1.10.0/glew-1.10.0.tgz",
+    "version": "2.3.1",
+    "upstream_urls": "https://downloads.sourceforge.net/sourceforge/glew/2.3.1/glew-2.3.1.tgz",
     "license": "BSD-3-Clause AND MIT"
   },
   {
@@ -931,9 +919,9 @@
   },
   {
     "name": "graphite2",
-    "version": "1.3.14",
-    "upstream_urls": "https://github.com/silnrsi/graphite/releases/download/1.3.14/graphite2-1.3.14.tgz",
-    "license": "LGPL-2.1-or-later OR GPL-2.0-or-later OR MPL-2.0"
+    "version": "1.3.15",
+    "upstream_urls": "https://github.com/silnrsi/graphite/releases/download/1.3.15/graphite2-1.3.15.tgz",
+    "license": "LGPL-2.1-or-later OR GPL-2.0-or-later OR MPL-2.0 OR MIT"
   },
   {
     "name": "grep",
@@ -1255,8 +1243,8 @@
   },
   {
     "name": "jansson",
-    "version": "2.14.1",
-    "upstream_urls": "https://github.com/akheron/jansson/archive/refs/tags/v2.14.1.tar.gz",
+    "version": "2.15.1",
+    "upstream_urls": "https://github.com/akheron/jansson/archive/refs/tags/v2.15.1.tar.gz",
     "license": "MIT AND dtoa"
   },
   {
@@ -1357,9 +1345,9 @@
   },
   {
     "name": "lame",
-    "version": "3.99.5",
-    "upstream_urls": "https://downloads.sourceforge.net/sourceforge/lame/lame-3.99.5.tar.gz",
-    "license": "LGPL-2.0-only"
+    "version": "4.0",
+    "upstream_urls": "https://downloads.sourceforge.net/sourceforge/lame/lame-4.0.tar.gz",
+    "license": "LGPL-2.0-or-later"
   },
   {
     "name": "lcms",
@@ -1381,9 +1369,9 @@
   },
   {
     "name": "libao",
-    "version": "1.1.0",
-    "upstream_urls": "http://downloads.xiph.org/releases/ao/libao-1.1.0.tar.gz",
-    "license": "GPL-2.0-only"
+    "version": "1.2.2",
+    "upstream_urls": "https://gitlab.xiph.org/xiph/libao/-/archive/1.2.2/libao-1.2.2.tar.gz",
+    "license": "GPL-2.0-or-later"
   },
   {
     "name": "libarchive",
@@ -1524,6 +1512,12 @@
     "license": "LGPL-2.1-or-later"
   },
   {
+    "name": "libdecor",
+    "version": "0.2.5",
+    "upstream_urls": "https://gitlab.freedesktop.org/libdecor/libdecor/-/releases/0.2.5/downloads/libdecor-0.2.5.tar.xz",
+    "license": "MIT"
+  },
+  {
     "name": "libdisplay-info",
     "version": "0.4.0",
     "upstream_urls": "https://gitlab.freedesktop.org/emersion/libdisplay-info/-/releases/0.4.0/downloads/libdisplay-info-0.4.0.tar.xz",
@@ -1627,8 +1621,8 @@
   },
   {
     "name": "libffi",
-    "version": "3.8.0",
-    "upstream_urls": "https://github.com/libffi/libffi/releases/download/v3.8.0/libffi-3.8.0.tar.gz",
+    "version": "3.8.1",
+    "upstream_urls": "https://github.com/libffi/libffi/releases/download/v3.8.1/libffi-3.8.1.tar.gz",
     "license": "MIT"
   },
   {
@@ -1747,8 +1741,8 @@
   },
   {
     "name": "libltdl",
-    "version": "2.5.4",
-    "upstream_urls": "https://ftp.gnu.org/gnu/libtool/libtool-2.5.4.tar.gz https://ftpmirror.gnu.org/libtool/libtool-2.5.4.tar.gz",
+    "version": "2.6.2",
+    "upstream_urls": "https://ftp.gnu.org/gnu/libtool/libtool-2.6.2.tar.gz https://ftpmirror.gnu.org/libtool/libtool-2.6.2.tar.gz",
     "license": "LGPL-2.0-or-later"
   },
   {
@@ -1880,7 +1874,7 @@
   {
     "name": "libnewt",
     "version": "0.52.21",
-    "upstream_urls": "https://releases.pagure.org/newt/newt-0.52.21.tar.gz",
+    "upstream_urls": "https://gitlab.com/newt-ui/newt/-/releases/0.52.21/downloads/newt-0.52.21.tar.gz",
     "license": "GPL-2.0-only"
   },
   {
@@ -2047,9 +2041,27 @@
   },
   {
     "name": "libseccomp",
-    "version": "2.6.1",
-    "upstream_urls": "https://github.com/seccomp/libseccomp/releases/download/v2.6.1/libseccomp-2.6.1.tar.gz",
+    "version": "2.6.2",
+    "upstream_urls": "https://github.com/seccomp/libseccomp/releases/download/v2.6.2/libseccomp-2.6.2.tar.gz",
     "license": "LGPL-2.1-only"
+  },
+  {
+    "name": "libselinux",
+    "version": "3.11",
+    "upstream_urls": "https://github.com/SELinuxProject/selinux/releases/download/3.11/libselinux-3.11.tar.gz",
+    "license": "public_domain"
+  },
+  {
+    "name": "libsemanage",
+    "version": "3.11",
+    "upstream_urls": "https://github.com/SELinuxProject/selinux/releases/download/3.11/libsemanage-3.11.tar.gz",
+    "license": "LGPL-2.1-or-later"
+  },
+  {
+    "name": "libsepol",
+    "version": "3.11",
+    "upstream_urls": "https://github.com/SELinuxProject/selinux/releases/download/3.11/libsepol-3.11.tar.gz",
+    "license": "LGPL-2.1-or-later"
   },
   {
     "name": "libserialport",
@@ -2329,8 +2341,8 @@
   },
   {
     "name": "libzip",
-    "version": "1.5.1",
-    "upstream_urls": "http://www.nih.at/libzip/libzip-1.5.1.tar.gz",
+    "version": "1.12.1",
+    "upstream_urls": "http://www.nih.at/libzip/libzip-1.12.1.tar.gz",
     "license": "BSD"
   },
   {
@@ -2443,9 +2455,9 @@
   },
   {
     "name": "lxc",
-    "version": "3.0.1",
-    "upstream_urls": "https://linuxcontainers.org/downloads/lxc/lxc-3.0.1.tar.gz",
-    "license": "unknown"
+    "version": "6.0.6",
+    "upstream_urls": "https://linuxcontainers.org/downloads/lxc/lxc-6.0.6.tar.gz",
+    "license": "LGPL-2.1-or-later AND GPL-2.0-only"
   },
   {
     "name": "lz4",
@@ -2467,9 +2479,9 @@
   },
   {
     "name": "mbedtls",
-    "version": "2.28.0",
-    "upstream_urls": "https://github.com/Mbed-TLS/mbedtls/archive/refs/tags/v2.28.0.tar.gz",
-    "license": "Apache-2.0"
+    "version": "4.1.2",
+    "upstream_urls": "https://github.com/Mbed-TLS/mbedtls/releases/download/mbedtls-4.1.2/mbedtls-4.1.2.tar.bz2",
+    "license": "Apache-2.0 OR GPL-2.0-or-later"
   },
   {
     "name": "mbw",
@@ -2490,12 +2502,6 @@
     "license": "GPL-2.0-only"
   },
   {
-    "name": "memtest",
-    "version": "0.0.4",
-    "upstream_urls": "http://www.madsgroup.org/~quintela/memtest/memtest-0.0.4.tar.bz2",
-    "license": "GPL-2.0-only"
-  },
-  {
     "name": "memtester",
     "version": "4.7.1",
     "upstream_urls": "http://pyropus.ca/software/memtester/old-versions/memtester-4.7.1.tar.gz",
@@ -2509,9 +2515,9 @@
   },
   {
     "name": "mesa-demos",
-    "version": "8.3.0",
-    "upstream_urls": "https://mesa.freedesktop.org/archive/demos/8.3.0/mesa-demos-8.3.0.tar.bz2",
-    "license": "unknown"
+    "version": "9.0.0",
+    "upstream_urls": "https://archive.mesa3d.org/demos/mesa-demos-9.0.0.tar.xz",
+    "license": "MIT AND HPND AND public_domain"
   },
   {
     "name": "mesalib",
@@ -2592,12 +2598,6 @@
     "license": "AGPL-3.0-only"
   },
   {
-    "name": "mosh",
-    "version": "1.3.2",
-    "upstream_urls": "https://github.com/mobile-shell/mosh/releases/download/mosh-1.3.2/mosh-1.3.2.tar.gz",
-    "license": "GPL-3.0-only"
-  },
-  {
     "name": "mosquitto",
     "version": "2.0.14",
     "upstream_urls": "https://mosquitto.org/files/source/mosquitto-2.0.14.tar.gz",
@@ -2611,8 +2611,8 @@
   },
   {
     "name": "mpg123",
-    "version": "1.26.3",
-    "upstream_urls": "http://www.mpg123.org/download/mpg123-1.26.3.tar.bz2",
+    "version": "1.33.7",
+    "upstream_urls": "http://www.mpg123.org/download/mpg123-1.33.7.tar.bz2",
     "license": "LGPL-2.1-only"
   },
   {
@@ -2779,8 +2779,8 @@
   },
   {
     "name": "nss-mdns",
-    "version": "0.10",
-    "upstream_urls": "http://0pointer.de/lennart/projects/nss-mdns/nss-mdns-0.10.tar.gz",
+    "version": "0.15.1",
+    "upstream_urls": "https://github.com/avahi/nss-mdns/releases/download/v0.15.1/nss-mdns-0.15.1.tar.gz",
     "license": "LGPL-2.1-or-later"
   },
   {
@@ -2833,8 +2833,8 @@
   },
   {
     "name": "open62541",
-    "version": "1.3.4",
-    "upstream_urls": "https://github.com/open62541/open62541/archive/refs/tags/v1.3.4.tar.gz",
+    "version": "1.3.23",
+    "upstream_urls": "https://github.com/open62541/open62541/archive/refs/tags/v1.3.23.tar.gz",
     "license": "MPL-2.0 AND BSD-3-Clause"
   },
   {
@@ -3066,6 +3066,12 @@
     "license": "GPL-3.0-or-later"
   },
   {
+    "name": "policycoreutils",
+    "version": "3.11",
+    "upstream_urls": "https://github.com/SELinuxProject/selinux/releases/download/3.11/policycoreutils-3.11.tar.gz",
+    "license": "GPL-2.0-only"
+  },
+  {
     "name": "polkit",
     "version": "124",
     "upstream_urls": "https://github.com/polkit-org/polkit/archive/refs/tags/124.tar.gz",
@@ -3169,9 +3175,9 @@
   },
   {
     "name": "python3",
-    "version": "3.13.2",
-    "upstream_urls": "https://www.python.org/ftp/python/3.13.2/Python-3.13.2.tar.xz https://python.org/ftp/python/3.13/Python-3.13.2.tar.xz",
-    "license": ""
+    "version": "3.13.18",
+    "upstream_urls": "https://www.python.org/ftp/python/3.13.18/Python-3.13.18.tar.xz https://python.org/ftp/python/3.13/Python-3.13.18.tar.xz",
+    "license": "PSF-2.0 AND BSD-2-Clause AND MIT"
   },
   {
     "name": "python3-adbus",
@@ -3442,6 +3448,12 @@
     "version": "0.9",
     "upstream_urls": "https://files.pythonhosted.org/packages/source/l/libevdev/libevdev-0.9.tar.gz",
     "license": "MIT"
+  },
+  {
+    "name": "python3-libselinux",
+    "version": "3.11",
+    "upstream_urls": "https://github.com/SELinuxProject/selinux/releases/download/3.11/libselinux-3.11.tar.gz",
+    "license": "public_domain"
   },
   {
     "name": "python3-lxml",
@@ -3811,8 +3823,8 @@
   },
   {
     "name": "python3-tornado",
-    "version": "6.5.5",
-    "upstream_urls": "https://files.pythonhosted.org/packages/source/t/tornado/tornado-6.5.5.tar.gz",
+    "version": "6.6.1",
+    "upstream_urls": "https://files.pythonhosted.org/packages/source/t/tornado/tornado-6.6.1.tar.gz",
     "license": "Apache-2.0"
   },
   {
@@ -3961,9 +3973,9 @@
   },
   {
     "name": "rawrec",
-    "version": "0.9.98",
-    "upstream_urls": "https://downloads.sourceforge.net/sourceforge/rawrec/rawrec-0.9.98.tar.gz",
-    "license": ""
+    "version": "0.9.991",
+    "upstream_urls": "https://downloads.sourceforge.net/sourceforge/rawrec/rawrec-0.9.991.tar.gz",
+    "license": "GPL-2.0-or-later"
   },
   {
     "name": "re2",
@@ -4044,12 +4056,6 @@
     "license": "LGPL-2.1-or-later AND GPL-2.0-or-later"
   },
   {
-    "name": "samba",
-    "version": "4.14.6",
-    "upstream_urls": "https://download.samba.org/pub/samba/stable/samba-4.14.6.tar.gz",
-    "license": "GPL-3.0-or-later AND LGPL-3.0-or-later"
-  },
-  {
     "name": "sbc",
     "version": "1.3",
     "upstream_urls": "https://mirrors.edge.kernel.org/pub/linux/bluetooth/sbc-1.3.tar.xz https://www.kernel.org/pub/linux/bluetooth/sbc-1.3.tar.xz",
@@ -4105,9 +4111,9 @@
   },
   {
     "name": "sdparm",
-    "version": "1.04",
-    "upstream_urls": "http://sg.danny.cz/sg/p/sdparm-1.04.tgz",
-    "license": ""
+    "version": "1.12",
+    "upstream_urls": "http://sg.danny.cz/sg/p/sdparm-1.12.tgz",
+    "license": "BSD-2-Clause AND BSD-3-Clause"
   },
   {
     "name": "seatd",
@@ -4122,10 +4128,10 @@
     "license": "GPL-3.0-only"
   },
   {
-    "name": "serdisplib",
-    "version": "1.97.9",
-    "upstream_urls": "https://downloads.sourceforge.net/sourceforge/project/serdisplib/serdisplib/1.97.9/serdisplib-1.97.9.tar.gz",
-    "license": "GPL-2.0-or-later"
+    "name": "selinux-python",
+    "version": "3.11",
+    "upstream_urls": "https://github.com/SELinuxProject/selinux/releases/download/3.11/selinux-python-3.11.tar.gz",
+    "license": "GPL-2.0-only"
   },
   {
     "name": "setmixer",
@@ -4231,8 +4237,8 @@
   },
   {
     "name": "spi-tools",
-    "version": "1.1.0",
-    "upstream_urls": "https://github.com/cpb-/spi-tools/archive/refs/tags/1.1.0.tar.gz",
+    "version": "1.2.0",
+    "upstream_urls": "https://github.com/cpb-/spi-tools/archive/refs/tags/1.2.0.tar.gz",
     "license": "GPL-2.0-only"
   },
   {
@@ -4338,12 +4344,6 @@
     "license": "BSD-3-Clause"
   },
   {
-    "name": "syslinux",
-    "version": "3.86",
-    "upstream_urls": "https://mirrors.edge.kernel.org/pub/linux/utils/boot/syslinux/3.xx/syslinux-3.86.tar.bz2 https://www.kernel.org/pub/linux/utils/boot/syslinux/3.xx/syslinux-3.86.tar.bz2",
-    "license": "unknown"
-  },
-  {
     "name": "syslogng",
     "version": "4.10.2",
     "upstream_urls": "https://github.com/balabit/syslog-ng/releases/download/syslog-ng-4.10.2/syslog-ng-4.10.2.tar.gz",
@@ -4381,8 +4381,8 @@
   },
   {
     "name": "tclap",
-    "version": "1.2.1",
-    "upstream_urls": "https://downloads.sourceforge.net/sourceforge/tclap/tclap-1.2.1.tar.gz",
+    "version": "1.4.0",
+    "upstream_urls": "https://downloads.sourceforge.net/sourceforge/tclap/v1.4.0/tclap-1.4.0.tar.gz",
     "license": "MIT"
   },
   {
@@ -4428,12 +4428,6 @@
     "license": "ISC"
   },
   {
-    "name": "tomoyo-tools",
-    "version": "2.5.0-20130406",
-    "upstream_urls": "http://jaist.dl.sourceforge.jp/tomoyo/53357/tomoyo-tools-2.5.0-20130406.tar.gz",
-    "license": "GPL-2.0-only"
-  },
-  {
     "name": "tpm2-abrmd",
     "version": "2.3.0",
     "upstream_urls": "https://github.com/tpm2-software/tpm2-abrmd/releases/download/2.3.0/tpm2-abrmd-2.3.0.tar.gz",
@@ -4447,8 +4441,8 @@
   },
   {
     "name": "tpm2-tss",
-    "version": "4.2.1",
-    "upstream_urls": "https://github.com/tpm2-software/tpm2-tss/releases/download/4.2.1/tpm2-tss-4.2.1.tar.gz",
+    "version": "4.2.2",
+    "upstream_urls": "https://github.com/tpm2-software/tpm2-tss/releases/download/4.2.2/tpm2-tss-4.2.2.tar.gz",
     "license": "BSD-2-Clause"
   },
   {
@@ -4471,9 +4465,9 @@
   },
   {
     "name": "twolame",
-    "version": "0.3.13",
-    "upstream_urls": "https://downloads.sourceforge.net/sourceforge/twolame/twolame-0.3.13.tar.gz",
-    "license": "unknown"
+    "version": "0.4.0",
+    "upstream_urls": "https://downloads.sourceforge.net/sourceforge/twolame/twolame-0.4.0.tar.gz",
+    "license": "LGPL-2.1-or-later"
   },
   {
     "name": "u-boot-tools",
@@ -4519,14 +4513,14 @@
   },
   {
     "name": "usb-modeswitch",
-    "version": "2.6.2",
-    "upstream_urls": "https://www.draisberghof.de/usb_modeswitch/usb-modeswitch-2.6.2.tar.bz2",
+    "version": "2.6.3",
+    "upstream_urls": "https://www.draisberghof.de/usb_modeswitch/usb-modeswitch-2.6.3.tar.bz2",
     "license": "GPL-2.0-only"
   },
   {
     "name": "usb-modeswitch-data",
-    "version": "20251207",
-    "upstream_urls": "https://www.draisberghof.de/usb_modeswitch/usb-modeswitch-data-20251207.tar.bz2",
+    "version": "20261111",
+    "upstream_urls": "https://www.draisberghof.de/usb_modeswitch/usb-modeswitch-data-20261111.tar.bz2",
     "license": "GPL-2.0-only"
   },
   {
@@ -4597,8 +4591,8 @@
   },
   {
     "name": "vorbis-tools",
-    "version": "1.4.0",
-    "upstream_urls": "http://downloads.xiph.org/releases/vorbis/vorbis-tools-1.4.0.tar.gz",
+    "version": "1.4.3",
+    "upstream_urls": "http://downloads.xiph.org/releases/vorbis/vorbis-tools-1.4.3.tar.gz",
     "license": "GPL-2.0-only"
   },
   {
@@ -4801,8 +4795,8 @@
   },
   {
     "name": "xkeyboard-config",
-    "version": "2.48",
-    "upstream_urls": "https://xorg.freedesktop.org/releases/individual/data/xkeyboard-config/xkeyboard-config-2.48.tar.xz",
+    "version": "2.49",
+    "upstream_urls": "https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config/-/archive/xkeyboard-config-2.49/xkeyboard-config-xkeyboard-config-2.49.tar.gz",
     "license": "HPND-sell-variant AND X11-distribute-modifications-variant AND MIT-open-group AND MIT AND X11 AND xkeyboard-config-Zinoviev"
   },
   {
@@ -5155,8 +5149,8 @@
   },
   {
     "name": "xorg-font-ttf-liberation",
-    "version": "2.00.1",
-    "upstream_urls": "https://releases.pagure.org/liberation-fonts/liberation-fonts-ttf-2.00.1.tar.gz",
+    "version": "2.1.5",
+    "upstream_urls": "https://github.com/liberationfonts/liberation-fonts/files/7261482/liberation-fonts-ttf-2.1.5.tar.gz",
     "license": "OFL-1.1"
   },
   {
@@ -5480,7 +5474,7 @@
   {
     "name": "zbar",
     "version": "0.23.95",
-    "upstream_urls": "https://linuxtv.org/downloads/zbar/zbar-0.23.95.tar.gz",
+    "upstream_urls": "https://github.com/mchehab/zbar/archive/refs/tags/0.23.95.tar.gz",
     "license": "LGPL-2.0-or-later"
   },
   {
