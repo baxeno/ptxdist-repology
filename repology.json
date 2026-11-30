@@ -643,8 +643,8 @@
   },
   {
     "name": "expat",
-    "version": "2.10.0",
-    "upstream_urls": "https://github.com/libexpat/libexpat/releases/download/R_2_10_0/expat-2.10.0.tar.bz2",
+    "version": "2.11.0",
+    "upstream_urls": "https://github.com/libexpat/libexpat/releases/download/R_2_11_0/expat-2.11.0.tar.bz2",
     "license": "MIT"
   },
   {
@@ -715,8 +715,8 @@
   },
   {
     "name": "findutils",
-    "version": "4.6.0",
-    "upstream_urls": "https://ftp.gnu.org/gnu/findutils/findutils-4.6.0.tar.gz https://ftpmirror.gnu.org/findutils/findutils-4.6.0.tar.gz",
+    "version": "4.11.0",
+    "upstream_urls": "https://ftp.gnu.org/gnu/findutils/findutils-4.11.0.tar.xz https://ftpmirror.gnu.org/findutils/findutils-4.11.0.tar.xz",
     "license": "GPL-3.0-or-later"
   },
   {
@@ -829,8 +829,8 @@
   },
   {
     "name": "glib",
-    "version": "2.90.1",
-    "upstream_urls": "https://download.gnome.org/sources/glib/2.90/glib-2.90.1.tar.xz https://ftp-stud.hs-esslingen.de/pub/Mirrors/ftp.gnome.org/sources/glib/2.90/glib-2.90.1.tar.xz",
+    "version": "2.90.2",
+    "upstream_urls": "https://download.gnome.org/sources/glib/2.90/glib-2.90.2.tar.xz https://ftp-stud.hs-esslingen.de/pub/Mirrors/ftp.gnome.org/sources/glib/2.90/glib-2.90.2.tar.xz",
     "license": "LGPL-2.1-or-later"
   },
   {
@@ -1621,8 +1621,8 @@
   },
   {
     "name": "libffi",
-    "version": "3.8.1",
-    "upstream_urls": "https://github.com/libffi/libffi/releases/download/v3.8.1/libffi-3.8.1.tar.gz",
+    "version": "3.8.2",
+    "upstream_urls": "https://github.com/libffi/libffi/releases/download/v3.8.2/libffi-3.8.2.tar.gz",
     "license": "MIT"
   },
   {
@@ -1723,8 +1723,8 @@
   },
   {
     "name": "libkmod",
-    "version": "34.3",
-    "upstream_urls": "https://mirrors.edge.kernel.org/pub/linux/utils/kernel/kmod/kmod-34.3.tar.xz https://www.kernel.org/pub/linux/utils/kernel/kmod/kmod-34.3.tar.xz",
+    "version": "34.4",
+    "upstream_urls": "https://mirrors.edge.kernel.org/pub/linux/utils/kernel/kmod/kmod-34.4.tar.xz https://www.kernel.org/pub/linux/utils/kernel/kmod/kmod-34.4.tar.xz",
     "license": "GPL-2.0-only AND LGPL-2.0-only"
   },
   {
@@ -1963,8 +1963,8 @@
   },
   {
     "name": "libpcap",
-    "version": "1.11.0",
-    "upstream_urls": "https://www.tcpdump.org/release/libpcap-1.11.0.tar.gz",
+    "version": "1.11.1",
+    "upstream_urls": "https://www.tcpdump.org/release/libpcap-1.11.1.tar.gz",
     "license": "BSD-3-Clause"
   },
   {
@@ -2359,8 +2359,8 @@
   },
   {
     "name": "linux-firmware",
-    "version": "20261019",
-    "upstream_urls": "https://mirrors.edge.kernel.org/pub/linux/kernel/firmware/linux-firmware-20261019.tar.gz https://www.kernel.org/pub/linux/kernel/firmware/linux-firmware-20261019.tar.gz",
+    "version": "20261124",
+    "upstream_urls": "https://mirrors.edge.kernel.org/pub/linux/kernel/firmware/linux-firmware-20261124.tar.gz https://www.kernel.org/pub/linux/kernel/firmware/linux-firmware-20261124.tar.gz",
     "license": "proprietary"
   },
   {
@@ -4063,8 +4063,8 @@
   },
   {
     "name": "screen",
-    "version": "5.0.2",
-    "upstream_urls": "https://ftp.gnu.org/gnu/screen/screen-5.0.2.tar.gz https://ftpmirror.gnu.org/screen/screen-5.0.2.tar.gz",
+    "version": "5.0.3",
+    "upstream_urls": "https://ftp.gnu.org/gnu/screen/screen-5.0.3.tar.gz https://ftpmirror.gnu.org/screen/screen-5.0.3.tar.gz",
     "license": "GPL-2.0-or-later"
   },
   {
@@ -4357,8 +4357,8 @@
   },
   {
     "name": "systemd",
-    "version": "261.1",
-    "upstream_urls": "https://github.com/systemd/systemd/archive/v261.1.tar.gz",
+    "version": "261.5",
+    "upstream_urls": "https://github.com/systemd/systemd/archive/v261.5.tar.gz",
     "license": "GPL-2.0-or-later AND LGPL-2.1-only"
   },
   {
@@ -5497,8 +5497,8 @@
   },
   {
     "name": "zstd",
-    "version": "1.5.7",
-    "upstream_urls": "https://github.com/facebook/zstd/archive/v1.5.7.tar.gz",
+    "version": "1.6.0",
+    "upstream_urls": "https://github.com/facebook/zstd/archive/v1.6.0.tar.gz",
     "license": "BSD-3-Clause OR GPL-2.0-only"
   }
 ]
