@@ -4441,8 +4441,8 @@
   },
   {
     "name": "tpm2-tss",
-    "version": "4.2.2",
-    "upstream_urls": "https://github.com/tpm2-software/tpm2-tss/releases/download/4.2.2/tpm2-tss-4.2.2.tar.gz",
+    "version": "4.2.3",
+    "upstream_urls": "https://github.com/tpm2-software/tpm2-tss/releases/download/4.2.3/tpm2-tss-4.2.3.tar.gz",
     "license": "BSD-2-Clause"
   },
   {
