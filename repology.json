@@ -517,8 +517,8 @@
   },
   {
     "name": "dnsmasq",
-    "version": "2.91",
-    "upstream_urls": "https://thekelleys.org.uk/dnsmasq/dnsmasq-2.91.tar.xz",
+    "version": "2.93",
+    "upstream_urls": "https://thekelleys.org.uk/dnsmasq/dnsmasq-2.93.tar.xz",
     "license": "GPL-2.0-only OR GPL-3.0-only"
   },
   {
@@ -535,8 +535,8 @@
   },
   {
     "name": "dropbear",
-    "version": "2026.94",
-    "upstream_urls": "https://matt.ucc.asn.au/dropbear/releases/dropbear-2026.94.tar.bz2 https://dropbear.nl/mirror/releases/dropbear-2026.94.tar.bz2",
+    "version": "2026.95",
+    "upstream_urls": "https://matt.ucc.asn.au/dropbear/releases/dropbear-2026.95.tar.bz2 https://dropbear.nl/mirror/releases/dropbear-2026.95.tar.bz2",
     "license": "MIT AND BSD-2-Clause AND SSH-short AND (custom OR WTFPL) AND Unlicense"
   },
   {
@@ -697,8 +697,8 @@
   },
   {
     "name": "fftw",
-    "version": "3.2.2",
-    "upstream_urls": "http://www.fftw.org/fftw-3.2.2.tar.gz",
+    "version": "3.3.11",
+    "upstream_urls": "http://www.fftw.org/fftw-3.3.11.tar.gz",
     "license": "GPL-2.0-or-later"
   },
   {
@@ -1099,8 +1099,8 @@
   },
   {
     "name": "hwdata",
-    "version": "0.413",
-    "upstream_urls": "https://github.com/vcrhonek/hwdata/archive/refs/tags/v0.413.tar.gz",
+    "version": "0.414",
+    "upstream_urls": "https://github.com/vcrhonek/hwdata/archive/refs/tags/v0.414.tar.gz",
     "license": "GPL-2.0-or-later OR X11"
   },
   {
@@ -1141,9 +1141,9 @@
   },
   {
     "name": "imagemagick",
-    "version": "7.1.1-12",
-    "upstream_urls": "https://imagemagick.org/archive/releases/ImageMagick-7.1.1-12.tar.xz",
-    "license": "Apache-2.0"
+    "version": "7.1.2-36",
+    "upstream_urls": "https://github.com/ImageMagick/ImageMagick/releases/download/7.1.2-36/ImageMagick-7.1.2-36.tar.xz",
+    "license": "ImageMagick"
   },
   {
     "name": "imx-kobs",
@@ -1447,8 +1447,8 @@
   },
   {
     "name": "libcap-ng",
-    "version": "0.9.6",
-    "upstream_urls": "https://github.com/stevegrubb/libcap-ng/archive/refs/tags/v0.9.6.tar.gz https://sources.buildroot.net/libcap-ng/libcap-ng-0.9.6.tar.gz",
+    "version": "1.0",
+    "upstream_urls": "https://github.com/stevegrubb/libcap-ng/archive/refs/tags/v1.0.tar.gz https://sources.buildroot.net/libcap-ng/libcap-ng-1.0.tar.gz",
     "license": "LGPL-2.1-or-later AND GPL-2.0-or-later"
   },
   {
@@ -1501,8 +1501,8 @@
   },
   {
     "name": "libcurl",
-    "version": "8.23.0",
-    "upstream_urls": "https://curl.se/download/curl-8.23.0.tar.xz",
+    "version": "8.24.0",
+    "upstream_urls": "https://curl.se/download/curl-8.24.0.tar.xz",
     "license": "curl"
   },
   {
@@ -1621,8 +1621,8 @@
   },
   {
     "name": "libffi",
-    "version": "3.8.2",
-    "upstream_urls": "https://github.com/libffi/libffi/releases/download/v3.8.2/libffi-3.8.2.tar.gz",
+    "version": "3.8.3",
+    "upstream_urls": "https://github.com/libffi/libffi/releases/download/v3.8.3/libffi-3.8.3.tar.gz",
     "license": "MIT"
   },
   {
@@ -1879,9 +1879,9 @@
   },
   {
     "name": "libnfnetlink",
-    "version": "1.0.1",
-    "upstream_urls": "https://ftp.netfilter.org/pub/libnfnetlink/libnfnetlink-1.0.1.tar.bz2",
-    "license": "GPL2"
+    "version": "1.0.2",
+    "upstream_urls": "https://ftp.netfilter.org/pub/libnfnetlink/libnfnetlink-1.0.2.tar.bz2",
+    "license": "GPL-2.0-or-later"
   },
   {
     "name": "libnftnl",
@@ -2083,8 +2083,8 @@
   },
   {
     "name": "libslirp",
-    "version": "4.9.7",
-    "upstream_urls": "https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.7/libslirp-v4.9.7.tar.bz2",
+    "version": "4.9.8",
+    "upstream_urls": "https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.8/libslirp-v4.9.8.tar.bz2",
     "license": "BSD-3-Clause AND MIT"
   },
   {
@@ -2101,8 +2101,8 @@
   },
   {
     "name": "libsodium",
-    "version": "1.0.20",
-    "upstream_urls": "https://download.libsodium.org/libsodium/releases/libsodium-1.0.20.tar.gz",
+    "version": "1.0.22",
+    "upstream_urls": "https://download.libsodium.org/libsodium/releases/libsodium-1.0.22.tar.gz",
     "license": "ISC"
   },
   {
@@ -2131,9 +2131,9 @@
   },
   {
     "name": "libsysfs",
-    "version": "2.1.0",
-    "upstream_urls": "https://downloads.sourceforge.net/sourceforge/linux-diag/sysfsutils-2.1.0.tar.gz",
-    "license": "GPL-2.0-only AND LGPL-2.0-only"
+    "version": "2.1.1",
+    "upstream_urls": "https://github.com/linux-ras/sysfsutils/archive/refs/tags/v2.1.1.tar.gz",
+    "license": "GPL-2.0-only AND LGPL-2.1-or-later"
   },
   {
     "name": "libtag",
@@ -2317,9 +2317,9 @@
   },
   {
     "name": "libxkbcommon",
-    "version": "1.13.2",
-    "upstream_urls": "https://github.com/xkbcommon/libxkbcommon/archive/refs/tags/xkbcommon-1.13.2.tar.gz",
-    "license": "MIT AND MIT-open-group AND X11 AND HPND AND HPND-sell-variant"
+    "version": "1.13.3",
+    "upstream_urls": "https://github.com/xkbcommon/libxkbcommon/archive/refs/tags/xkbcommon-1.13.3.tar.gz",
+    "license": "MIT AND MIT-open-group AND ISC AND X11 AND HPND AND HPND-sell-variant"
   },
   {
     "name": "libxml2",
@@ -2382,10 +2382,10 @@
     "license": "ISC"
   },
   {
-    "name": "llvm",
-    "version": "21.1.4",
-    "upstream_urls": "https://github.com/llvm/llvm-project/releases/download/llvmorg-21.1.4/llvm-21.1.4.src.tar.xz",
-    "license": "Apache-2.0 WITH LLVM-exception AND NCSA"
+    "name": "llvm-project",
+    "version": "23.1.6",
+    "upstream_urls": "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.6/llvm-project-23.1.6.src.tar.xz",
+    "license": "Apache-2.0 WITH LLVM_PROJECT-exception AND NCSA"
   },
   {
     "name": "lm_sensors",
@@ -2521,8 +2521,8 @@
   },
   {
     "name": "mesalib",
-    "version": "26.2.7",
-    "upstream_urls": "https://mesa.freedesktop.org/archive/mesa-26.2.7.tar.xz",
+    "version": "26.3.1",
+    "upstream_urls": "https://mesa.freedesktop.org/archive/mesa-26.3.1.tar.xz",
     "license": "MIT AND BSL-1.0"
   },
   {
@@ -2563,8 +2563,8 @@
   },
   {
     "name": "mmc-utils",
-    "version": "2022-09-27-gdfc3b6ecda84",
-    "upstream_urls": "https://git.kernel.org/pub/scm/utils/mmc/mmc-utils.git/snapshot/mmc-utils-2022-09-27-gdfc3b6ecda84.tar.gz",
+    "version": "1.0",
+    "upstream_urls": "https://git.kernel.org/pub/scm/utils/mmc/mmc-utils.git/snapshot/mmc-utils-1.0.tar.gz",
     "license": "GPL-2.0-only AND BSD-3-Clause"
   },
   {
@@ -2599,8 +2599,8 @@
   },
   {
     "name": "mosquitto",
-    "version": "2.0.14",
-    "upstream_urls": "https://mosquitto.org/files/source/mosquitto-2.0.14.tar.gz",
+    "version": "2.0.23",
+    "upstream_urls": "https://mosquitto.org/files/source/mosquitto-2.0.23.tar.gz",
     "license": "EPL-2.0 OR BSD-3-Clause"
   },
   {
@@ -2881,14 +2881,14 @@
   },
   {
     "name": "openssl",
-    "version": "3.5.9",
-    "upstream_urls": "https://github.com/openssl/openssl/releases/download/openssl-3.5.9/openssl-3.5.9.tar.gz https://www.openssl.org/source/openssl-3.5.9.tar.gz https://www.openssl.org/source/old/3.5/openssl-3.5.9.tar.gz",
+    "version": "3.5.10",
+    "upstream_urls": "https://github.com/openssl/openssl/releases/download/openssl-3.5.10/openssl-3.5.10.tar.gz https://www.openssl.org/source/openssl-3.5.10.tar.gz https://www.openssl.org/source/old/3.5/openssl-3.5.10.tar.gz",
     "license": "Apache-2.0"
   },
   {
     "name": "openvpn",
-    "version": "2.7.1",
-    "upstream_urls": "https://github.com/OpenVPN/openvpn/releases/download/v2.7.1/openvpn-2.7.1.tar.gz",
+    "version": "2.7.9",
+    "upstream_urls": "https://github.com/OpenVPN/openvpn/releases/download/v2.7.9/openvpn-2.7.9.tar.gz",
     "license": "GPL-2.0-only WITH (openvpn-openssl-exception AND custom-exception) AND BSD-2-Clause AND BSD-3-Clause AND ((GPL-2.0-only WITH Linux-syscall-note) OR BSD-3-Clause)"
   },
   {
@@ -3367,8 +3367,8 @@
   },
   {
     "name": "python3-grpcio",
-    "version": "1.78.0",
-    "upstream_urls": "https://files.pythonhosted.org/packages/source/g/grpcio/grpcio-1.78.0.tar.gz",
+    "version": "1.85.4",
+    "upstream_urls": "https://files.pythonhosted.org/packages/source/g/grpcio/grpcio-1.85.4.tar.gz",
     "license": "BSD-3-Clause AND Apache-2.0 AND MPL-2.0"
   },
   {
@@ -3577,8 +3577,8 @@
   },
   {
     "name": "python3-protobuf",
-    "version": "7.34.1",
-    "upstream_urls": "https://files.pythonhosted.org/packages/source/p/protobuf/protobuf-7.34.1.tar.gz",
+    "version": "7.35.1",
+    "upstream_urls": "https://files.pythonhosted.org/packages/source/p/protobuf/protobuf-7.35.1.tar.gz",
     "license": "BSD-3-Clause AND custom-exception"
   },
   {
@@ -3907,8 +3907,8 @@
   },
   {
     "name": "qemu",
-    "version": "11.1.3",
-    "upstream_urls": "https://download.qemu.org/qemu-11.1.3.tar.xz",
+    "version": "11.1.4",
+    "upstream_urls": "https://download.qemu.org/qemu-11.1.4.tar.xz",
     "license": "GPL-2.0-only AND GPL-2.0-or-later AND MIT AND BSD-1-Clause AND BSD-2-Clause AND BSD-3-Clause"
   },
   {
@@ -4345,8 +4345,8 @@
   },
   {
     "name": "syslogng",
-    "version": "4.10.2",
-    "upstream_urls": "https://github.com/balabit/syslog-ng/releases/download/syslog-ng-4.10.2/syslog-ng-4.10.2.tar.gz",
+    "version": "4.13.0",
+    "upstream_urls": "https://github.com/balabit/syslog-ng/releases/download/syslog-ng-4.13.0/syslog-ng-4.13.0.tar.gz",
     "license": "GPL-2.0-or-later AND LGPL-2.1-only"
   },
   {
@@ -4558,6 +4558,12 @@
     "version": "3.27.1",
     "upstream_urls": "https://sourceware.org/pub/valgrind/valgrind-3.27.1.tar.bz2",
     "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "venus-protocol",
+    "version": "1.1.3",
+    "upstream_urls": "https://gitlab.freedesktop.org/virgl/venus-protocol.git;tag=v1.1.3",
+    "license": "MIT"
   },
   {
     "name": "vim",
